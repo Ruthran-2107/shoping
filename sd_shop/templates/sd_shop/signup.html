@@ -1,0 +1,56 @@
+
+{% extends 'sd_shop/layout/main.html'%}
+{% block title%}
+Krish&jo_fashion|Signup page
+{% endblock title%}
+
+    {% block content%}
+
+    <div class="container" style="margin-top: 70px;">
+    <h1>Signup page</h1>
+    <!-- {% include 'sd_shop/include/message.html'%} -->
+   
+    </div>
+
+    <form action="" method="post">
+      {% csrf_token%}
+
+      <section style="display: flex; justify-content: center; align-items: center; font-weight: bold; text-transform: capitalize; ">
+        <div style="width: 500px;" >
+
+        <div> <label for="" >username :</label><br>{{form.username}}
+        {% if form.errors.username %}
+        <label for="" class="text-danger">{{form.errors.username}}</label>
+        {% endif %}
+        </div>
+        <div><label for="">Email:</label><br> {{form.email}} 
+        
+         {% if form.errors.email %}
+        <label for="" class="text-danger">{{ form.errors.email}}</label>
+        {% endif %}</div>
+        <div> <label for="">password :</label><br>{{form.password1}}
+             {% if form.errors.password1 %}
+        <label for="" class="text-danger">{{form.errors.password1}}</label>
+        {% endif %}
+        
+        </div>
+        <div><label for="">Confirm password :</label><br>{{form.password2}}
+             {% if form.errors.password2 %}
+        <label for="" class="text-danger">{{form.errors.password2}}</label>
+        {% endif %}
+        
+        </div>
+
+        
+          
+
+        <button type="submit">Signup</button>
+        <p>already User?<a href="{% url 'login'%}">Login now</a></p>
+        </div>
+
+        </section>
+
+    </form>
+
+    {% endblock content%}
+    

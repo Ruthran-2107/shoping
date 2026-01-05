@@ -1,0 +1,22 @@
+
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=Bungee+Spice&display=swap');
+
+.carousel-item{
+    object-fit: cover;
+    object-position: top;
+    height: 80vh;
+    overflow: hidden;
+}
+
+html{
+    font-size: 14px;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+
+
+
